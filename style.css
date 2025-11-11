@@ -1,0 +1,89 @@
+body{
+  font-family: 'Poppins', sans-serif;
+   margin: 0;
+    background: #2A7B9B;
+background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+
+ margin: 20px;
+  line-height: 1.6;
+  
+
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  color: #00aaff;
+  font-size: 24px;
+  margin-bottom: 20px;
+/* Heading color and alignment */
+}
+.div1 {
+  color: blue;
+  text-align: right;
+}
+
+/* Paragraphs and inner content right align */
+.right-align {
+  text-align: right;
+}
+
+/* Subtitle right aligned */
+.subtitle {
+  text-align:right ;
+}
+
+/* Optional: make navigation left aligned */
+nav {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+
+
+
+.div2{
+  color: blue;
+  text-align: left;
+  
+  
+}
+
+.left-align {
+  text-align: left;
+}
+
+.center-text {
+  text-align: center;
+  margin: 0 auto;
+  width: 80%;   
+}
+
+.center-text h2 {
+  color: blue;
+  text-align: center;
+  
+}
+
+
+
+
+.left-align {
+  text-align: left;
+}
+
+.blue-heading {
+  color: blue;
+}
+
+.footer {
+  text-align: left;
+  font-weight: bold;
+}
+
+
+
+
